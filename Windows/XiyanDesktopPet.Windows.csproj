@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <DisableTransitiveFrameworkReferenceDownloads>true</DisableTransitiveFrameworkReferenceDownloads>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>XiyanDesktopPet</AssemblyName>
+    <RootNamespace>XiyanDesktopPet</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <!-- WPF creates the windows and uses the manifest's DPI mode. WinForms supplies the tray icon. -->
+    <NoWarn>$(NoWarn);WFO0003</NoWarn>
+    <Version>0.1.0</Version>
+    <AssemblyTitle>溪言桌宠</AssemblyTitle>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="Bridge/**" />
+  </ItemGroup>
+</Project>
