@@ -1,0 +1,17 @@
+{
+  "formatVersion": 1,
+  "id": "luo-xiaohei-example",
+  "name": "罗小黑",
+  "poses": {
+    "idle": "idle.png",
+    "front": "front.png",
+    "side": "side.png",
+    "overShoulder": "over-shoulder.png"
+  },
+  "anchors": {
+    "key": { "x": 318, "y": 70 },
+    "tail": { "x": 318, "y": 102 },
+    "bell": { "x": 123, "y": 124 },
+    "status": { "x": 65, "y": 15 }
+  }
+}
